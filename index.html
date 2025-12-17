@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Dashboard</title>
+        <!-- Font Awesome CDN -->
+        <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        />
+        <!-- Your custom CSS -->
+        <link rel="stylesheet" href="styles.css" />
+        <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+        <script src="script.js"></script>
+    </head>
+    <body>
+        <div class="main-container">
+
+            <!-- LEFT COLUMN (20%) -->
+            <aside class="side-section">
+            <h3 class="side-title">Toggle Components</h3>
+            <div class="toggle-item">
+                <div class="toggle-text">
+                <div class="toggle-title">Top Navigation Bar</div>
+                <div class="toggle-content">
+                    Toggle the visibility of the Top Navigation Bar
+                </div>
+                </div>
+                <input type="checkbox" id="toggle1" class="toggle-checkbox" >
+                <label for="toggle1" class="toggle-slider"></label>
+            </div>
+
+            <div class="toggle-item">
+                <div class="toggle-text">
+                <div class="toggle-title">Side Navigation Bar</div>
+                <div class="toggle-content">
+                    Toggle the visibility of the Side Navigation Bar
+                </div>
+                </div>
+                <input type="checkbox" id="toggle2" class="toggle-checkbox" >
+                <label for="toggle2" class="toggle-slider"></label>
+            </div>
+
+            <div class="toggle-item">
+                <div class="toggle-text">
+                <div class="toggle-title">Dashboard Content</div>
+                <div class="toggle-content">
+                    Toggle the visibility of the Main Content
+                </div>
+                </div>
+                <input type="checkbox" id="toggle3" class="toggle-checkbox" >
+                <label for="toggle3" class="toggle-slider"></label>
+            </div>
+            </aside>
+
+            <!-- RIGHT COLUMN (80%) -->
+            <main class="content">
+            <header class="container">
+                <h4 id="heading">Acme Co</h4>
+                <nav class="top-navbar">
+                <a href="#">About</a>
+                <a href="#">Services</a>
+                <a href="#">Contact</a>
+                </nav>
+            </header>
+            <section class="profile-section">
+                <img
+                src="public/profile-avatar.jpeg"
+                alt="Profile"
+                class="profile-avatar"
+                />
+                <div class="profile-info">
+                    <div class="profile-name">Emily Carter</div>
+                    <div class="profile-role">Product Manager </div>
+                </div>
+            </section>
+
+            <section class="side-navbar-section">
+            <nav class="side-navbar">
+            <a href="#dashboard" class="active" ><i class="fas fa-home"></i> Dashboard</a>
+            <a href="#"><i class="fas fa-folder"></i> Projects</a>
+            <a href="#"><i class="fas fa-check-square"></i> Task</a>
+            <a href="#"><i class="fas fa-clipboard"></i> Report</a>
+            <a href="#"><i class="fas fa-cog"></i> Settings</a>
+            </nav>
+            </section>
+
+            <section class="content-section">
+                <div class="dashboard" id="dashboard">
+                <h4 id="content-heading">Dashboard Overview</h4>
+                <img
+                src="public/content-image.png"
+                alt="Content"
+                class="content-image"
+                />
+                </div>
+                <div class="key metrics">
+                    <h4 id="content-heading">Key Metrics</h4>
+                    <p class="metrics-content">Here's a summary of your recent activity and key metrics. Stay updated on your projects, tasks and team performance .</p>
+                    <button type="button" class="create-button"> Create New Project</button>
+                    <button type="button" class="view-button"> View All Projects</button>
+                </div>
+            </section>
+            </main>
+        </div>
+    </body>
+</html>
